@@ -31,3 +31,28 @@ footer {
     padding: 20px;
     color: #666;
 }
+
+/* HU-004: Estilos para tareas completadas */
+.task-list {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.task-item {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.task-item.completed .task-title {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.task-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+}
