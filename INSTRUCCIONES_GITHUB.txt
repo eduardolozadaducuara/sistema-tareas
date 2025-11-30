@@ -1,0 +1,78 @@
+================================================================================
+INSTRUCCIONES PARA SUBIR EL PROYECTO A GITHUB
+Actividad 4 - Utilizando sistemas de control de versiones
+================================================================================
+
+El proyecto ya tiene:
+✓ Git inicializado
+✓ 5 historias de usuario (HU-001 a HU-005)
+✓ 5 ramas creadas (una por cada HU)
+✓ Commits de diferentes integrantes
+✓ Archivo .gitignore configurado
+✓ README.md con documentacion
+
+================================================================================
+PASOS PARA COMPLETAR:
+================================================================================
+
+1. CREAR REPOSITORIO EN GITHUB
+   - Ve a https://github.com
+   - Inicia sesion (o crea cuenta si no tienes)
+   - Clic en "New repository" (boton verde)
+   - Nombre: sistema-tareas
+   - Descripcion: Proyecto para actividad de Git
+   - Dejarlo PUBLICO
+   - NO marcar "Initialize with README" (ya tenemos uno)
+   - Clic en "Create repository"
+
+2. CONECTAR CON GITHUB (ejecutar en la carpeta del proyecto)
+   
+   Abre Git Bash o PowerShell en: C:\archi\sistema-tareas
+   
+   Ejecuta estos comandos (cambia TU_USUARIO por tu usuario de GitHub):
+
+   git remote add origin https://github.com/TU_USUARIO/sistema-tareas.git
+   git push -u origin master
+
+   Para subir todas las ramas:
+   git push origin feature/HU-001-agregar-tareas
+   git push origin feature/HU-002-buscar-tareas
+   git push origin feature/HU-003-estadisticas
+   git push origin feature/HU-004-completar-tareas
+   git push origin feature/HU-005-eliminar-tareas
+
+3. VERIFICAR EN GITHUB
+   - Ve a https://github.com/TU_USUARIO/sistema-tareas
+   - Deberias ver todos los archivos
+   - En "branches" deberias ver las 6 ramas (master + 5 features)
+
+================================================================================
+COMANDOS GIT UTILIZADOS EN ESTE PROYECTO:
+================================================================================
+
+git init                    - Inicializar repositorio
+git add .                   - Agregar archivos al staging
+git commit -m "mensaje"     - Guardar cambios
+git branch nombre           - Crear rama
+git checkout rama           - Cambiar de rama
+git merge rama              - Unir ramas
+git status                  - Ver estado de archivos
+git log --oneline           - Ver historial
+git remote add origin URL   - Conectar con GitHub
+git push origin rama        - Subir cambios
+git clone URL               - Clonar repositorio (para otros integrantes)
+.gitignore                  - Archivo para ignorar archivos
+
+================================================================================
+PARA LOS OTROS INTEGRANTES DEL EQUIPO:
+================================================================================
+
+Una vez subido a GitHub, los demas pueden clonarlo asi:
+
+git clone https://github.com/TU_USUARIO/sistema-tareas.git
+cd sistema-tareas
+
+Y luego hacer sus propios commits y push.
+
+================================================================================
+
