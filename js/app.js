@@ -1,6 +1,12 @@
 // Sistema de Gestion de Tareas
 // Proyecto para Actividad de Git
-// HU-001: Funcionalidad para agregar nuevas tareas implementada
+// 
+// Historias de Usuario implementadas:
+// HU-001: Funcionalidad para agregar nuevas tareas
+// HU-002: Funcionalidad de busqueda de tareas
+// HU-003: Seccion de estadisticas
+// HU-004: Marcar tareas como completadas
+// HU-005: Eliminar tareas con confirmacion
 
 // Array para almacenar las tareas
 let tasks = [];
