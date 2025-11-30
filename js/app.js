@@ -23,6 +23,7 @@ function addTask() {
     
     tasks.push(task);
     renderTasks();
+    updateStats();
     document.getElementById('taskForm').reset();
 }
 
@@ -39,6 +40,17 @@ function searchTasks(query) {
     renderTasks(filtered);
 }
 
+// HU-003: Funcion para actualizar estadisticas
+function updateStats() {
+    const total = tasks.length;
+    const completed = tasks.filter(t => t.completed).length;
+    const pending = total - completed;
+    
+    document.getElementById('totalTasks').textContent = total;
+    document.getElementById('completedTasks').textContent = completed;
+    document.getElementById('pendingTasks').textContent = pending;
+}
+
 function renderTasks(tasksToShow) {
     const container = document.getElementById('tasks');
     const list = tasksToShow || tasks;
@@ -49,3 +61,6 @@ function renderTasks(tasksToShow) {
         </div>
     `).join('');
 }
+
+// Actualizar stats al cargar
+document.addEventListener('DOMContentLoaded', updateStats);
