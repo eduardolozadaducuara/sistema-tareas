@@ -138,3 +138,17 @@ footer {
 .priority-alta { background: #e74c3c; color: white; }
 .priority-media { background: #f39c12; color: white; }
 .priority-baja { background: #27ae60; color: white; }
+
+/* HU-005: Estilos para boton eliminar */
+.btn-delete {
+    background: #e74c3c;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    background: #c0392b;
+}

@@ -61,6 +61,15 @@ function toggleTask(id) {
     }
 }
 
+// HU-005: Funcion para eliminar tareas
+function deleteTask(id) {
+    if (confirm('¿Seguro que desea eliminar esta tarea?')) {
+        tasks = tasks.filter(t => t.id !== id);
+        renderTasks();
+        updateStats();
+    }
+}
+
 function renderTasks(tasksToShow) {
     const container = document.getElementById('tasks');
     const list = tasksToShow || tasks;
@@ -70,6 +79,7 @@ function renderTasks(tasksToShow) {
                    onchange="toggleTask(${task.id})">
             <span class="task-title">${task.title}</span>
             <span class="task-priority priority-${task.priority}">${task.priority}</span>
+            <button class="btn-delete" onclick="deleteTask(${task.id})">Eliminar</button>
         </div>
     `).join('');
 }
