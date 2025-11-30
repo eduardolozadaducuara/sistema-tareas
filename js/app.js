@@ -1,5 +1,6 @@
 // Sistema de Gestion de Tareas
 // Proyecto para Actividad de Git
+// HU-001: Funcionalidad para agregar nuevas tareas implementada
 
 // Array para almacenar las tareas
 let tasks = [];
