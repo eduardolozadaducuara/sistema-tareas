@@ -51,11 +51,23 @@ function updateStats() {
     document.getElementById('pendingTasks').textContent = pending;
 }
 
+// HU-004: Funcion para marcar tarea como completada
+function toggleTask(id) {
+    const task = tasks.find(t => t.id === id);
+    if (task) {
+        task.completed = !task.completed;
+        renderTasks();
+        updateStats();
+    }
+}
+
 function renderTasks(tasksToShow) {
     const container = document.getElementById('tasks');
     const list = tasksToShow || tasks;
     container.innerHTML = list.map(task => `
-        <div class="task-item">
+        <div class="task-item ${task.completed ? 'completed' : ''}">
+            <input type="checkbox" ${task.completed ? 'checked' : ''} 
+                   onchange="toggleTask(${task.id})">
             <span class="task-title">${task.title}</span>
             <span class="task-priority priority-${task.priority}">${task.priority}</span>
         </div>

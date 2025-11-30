@@ -113,10 +113,23 @@ footer {
     margin-bottom: 10px;
     border-radius: 4px;
     display: flex;
-    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+/* HU-004: Estilos para tareas completadas */
+.task-item.completed .task-title {
+    text-decoration: line-through;
+    color: #999;
+}
+
+.task-item input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
 }
 
 .task-priority {
+    margin-left: auto;
     padding: 3px 8px;
     border-radius: 3px;
     font-size: 12px;
