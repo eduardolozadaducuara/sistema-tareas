@@ -1,5 +1,6 @@
 // Sistema de Gestion de Tareas
 // Proyecto para Actividad de Git
+// HU-002: Funcionalidad de busqueda de tareas implementada
 
 // Array para almacenar las tareas
 let tasks = [];
