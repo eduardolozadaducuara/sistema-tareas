@@ -31,3 +31,49 @@ footer {
     padding: 20px;
     color: #666;
 }
+
+/* HU-001: Estilos para agregar tareas */
+.add-task, .task-list {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+#taskForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#taskForm input, #taskForm textarea, #taskForm select, #taskForm button {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+#taskForm button {
+    background: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.task-item {
+    padding: 15px;
+    border: 1px solid #eee;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.task-priority {
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.priority-alta { background: #e74c3c; color: white; }
+.priority-media { background: #f39c12; color: white; }
+.priority-baja { background: #27ae60; color: white; }

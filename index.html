@@ -13,7 +13,24 @@
         </header>
         <main>
             <div id="app">
-                <!-- Las funcionalidades se agregaran en las ramas -->
+                <!-- HU-001: Formulario para agregar tareas -->
+                <section class="add-task">
+                    <h2>Nueva Tarea</h2>
+                    <form id="taskForm">
+                        <input type="text" id="taskTitle" placeholder="Titulo de la tarea" required>
+                        <textarea id="taskDescription" placeholder="Descripcion"></textarea>
+                        <select id="taskPriority">
+                            <option value="baja">Baja</option>
+                            <option value="media">Media</option>
+                            <option value="alta">Alta</option>
+                        </select>
+                        <button type="submit">Agregar</button>
+                    </form>
+                </section>
+                <section class="task-list">
+                    <h2>Mis Tareas</h2>
+                    <div id="tasks"></div>
+                </section>
             </div>
         </main>
         <footer>
