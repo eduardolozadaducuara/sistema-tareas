@@ -26,9 +26,23 @@ function addTask() {
     document.getElementById('taskForm').reset();
 }
 
-function renderTasks() {
+// HU-002: Funcion para buscar tareas
+document.getElementById('searchInput').addEventListener('input', function(e) {
+    searchTasks(e.target.value);
+});
+
+function searchTasks(query) {
+    const filtered = tasks.filter(task => 
+        task.title.toLowerCase().includes(query.toLowerCase()) ||
+        task.description.toLowerCase().includes(query.toLowerCase())
+    );
+    renderTasks(filtered);
+}
+
+function renderTasks(tasksToShow) {
     const container = document.getElementById('tasks');
-    container.innerHTML = tasks.map(task => `
+    const list = tasksToShow || tasks;
+    container.innerHTML = list.map(task => `
         <div class="task-item">
             <span class="task-title">${task.title}</span>
             <span class="task-priority priority-${task.priority}">${task.priority}</span>

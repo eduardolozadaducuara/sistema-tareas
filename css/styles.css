@@ -59,6 +59,22 @@ footer {
     cursor: pointer;
 }
 
+/* HU-002: Estilos para buscador */
+.search-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.search-section input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
 .task-item {
     padding: 15px;
     border: 1px solid #eee;
